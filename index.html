@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cremas 🍯</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#ffd56b,#ffb347);
+    margin:0;
+    padding:20px;
+}
+
+.container{
+    max-width:600px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+h1{
+    text-align:center;
+    color:#d97706;
+}
+
+.produto{
+    margin:15px 0;
+    padding:12px;
+    background:#fff8e6;
+    border-radius:10px;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#d97706;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:.9;
+}
+
+#resultado{
+    margin-top:20px;
+    text-align:center;
+    font-size:22px;
+    color:green;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Cremas 🍯</h1>
+
+    <h2>Escolha seus produtos:</h2>
+
+    <div class="produto">
+        <input type="checkbox" id="rosas">
+        <label for="rosas">🌹 Flor de Rosas</label>
+    </div>
+
+    <div class="produto">
+        <input type="checkbox" id="mel">
+        <label for="mel">🍯 Creme de Mel</label>
+    </div>
+
+    <div class="produto">
+        <input type="checkbox" id="marroquino">
+        <label for="marroquino">🧴 Hidratante Marroquino</label>
+    </div>
+
+    <h2>Forma de Pagamento</h2>
+
+    <input type="radio" name="pagamento" required> 💰 Dinheiro<br><br>
+    <input type="radio" name="pagamento"> 📱 PIX
+
+    <br><br>
+
+    <button onclick="finalizarPedido()">
+        Finalizar Pedido
+    </button>
+
+    <div id="resultado"></div>
+
+</div>
+
+<script>
+function finalizarPedido(){
+    document.getElementById("resultado").innerHTML =
+    "✅ Pedido feito com sucesso!";
+}
+</script>
+
+</body>
+</html>
